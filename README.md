@@ -1,7 +1,3 @@
-# About Me:
+# Kosal
 
-I'll be using github as a storage space for my personal project.
-
-web: https://kosal.dev
-
-@kanade3010
+[Website](https://kosal.dev) · [0x1d1e](https://github.com/0x1d1e)
